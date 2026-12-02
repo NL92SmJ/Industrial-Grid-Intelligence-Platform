@@ -1,0 +1,8 @@
+﻿target,action,backup_hours,risk_human_safety,risk_economic,reason
+Krankenhaus_St_Marien,Eigener Diesel-Notstrom aktivieren und Notstrom aktivieren + Batterie-Speicher_West routen,2,Hoch,Hoch,"Da das Krankenhaus nur 2 Stunden Notstrom hat und eine Lücke von 2 Stunden entsteht, ist dies eine kritische Situation für die Sicherheit der Patienten. Die Notstrom-Überbrückung durch die Batterie-Speicher-West ist unerlässlich."
+Feuerwehr_Wache_2,Sofort Notstrom aktivieren und Last um 50% drosseln,3,Mittel,Mittel,"Da der Feuerwehr-Wache-2 ein eigenes Notstrom-System hat, das für 5 Stunden ausreicht, kann die Last um 50% drosseln, um die Ausfallzeit zu minimieren."
+Batterie_Speicher_West,Batterie-Speicher-West aktivieren und Notstrom aktivieren + Krankenhaus-St_Marien routen,1,Mittel,Gering,"Die Batterie-Speicher-West kann als mobiler Puffer bis zu 3 Stunden Notstrom liefern, was die Lücke am Krankenhaus-St_Marien minimiert."
+Industrie_Halle_B,Produktionsdrosselung um 50% durchschalten,0,Keine,Mittel,"Da es sich um eine Produktionshalle handelt, kann die Produktionsdrosselung um 50% durchgeschaltet werden, um den wirtschaftlichen Verlust zu minimieren."
+Autowaesche_Express,Sofort vom Netz trennen,0,Keine,Gering,"Da die Autowaesche_Express flexibel ist und sofort vom Netz getrennt werden kann, ist dies eine geringe Priorität."
+SolarPark_Alpha,Keine Maßnahmen erforderlich,0,Keine,Gering,"Da es sich um ein Solarpark handelt, ist es unwahrscheinlich, dass eine Maßnahme erforderlich ist."
+Batterie_Speicher_West,Batterie-Speicher-West aktivieren und Notstrom aktivieren + Krankenhaus-St_Marien routen,1,Mittel,Gering,"Die Batterie-Speicher-West kann als mobiler Puffer bis zu 3 Stunden Notstrom liefern, was die Lücke am Krankenhaus-St_Marien minimiert."
